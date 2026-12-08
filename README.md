@@ -5,32 +5,32 @@
 </p>
 
 <p align="center">
-  <a href="https://t.me/MONOBEARW"><img src="https://img.shields.io/badge/Telegram-@MONOBEARW-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="mailto:sakovic001@gmail.com"><img src="https://img.shields.io/badge/Email-sakovic001%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://t.me/MONOBEARW"><img src="https://img.shields.io/badge/Telegram-@MONOBEARW-161b22?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=8b949e" alt="Telegram" /></a>
+  <a href="mailto:sakovic001@gmail.com"><img src="https://img.shields.io/badge/Email-sakovic001%40gmail.com-161b22?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=8b949e" alt="Email" /></a>
 </p>
 
-### Stack
+<h3 align="center">Stack</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,go,postgres,redis,docker,git,linux" alt="Python, PyTorch, scikit-learn, FastAPI, Go, PostgreSQL, Redis, Docker, Git, Linux" />
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge" alt="LightGBM" />
-  <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logoColor=black" alt="CatBoost" />
-  <img src="https://img.shields.io/badge/XGBoost-EB4D28?style=for-the-badge" alt="XGBoost" />
-  <img src="https://img.shields.io/badge/Optuna-4C72B0?style=for-the-badge" alt="Optuna" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white" alt="Polars" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
-  <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
-  <img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
-  <img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
-  <img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white" alt="gRPC" />
+<p align="center">
+  <img src="https://img.shields.io/badge/LightGBM-161b22?style=for-the-badge" alt="LightGBM" />
+  <img src="https://img.shields.io/badge/CatBoost-161b22?style=for-the-badge" alt="CatBoost" />
+  <img src="https://img.shields.io/badge/XGBoost-161b22?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Optuna-161b22?style=for-the-badge" alt="Optuna" />
+  <img src="https://img.shields.io/badge/pandas-161b22?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/Polars-161b22?style=for-the-badge&logo=polars&logoColor=white" alt="Polars" />
+  <img src="https://img.shields.io/badge/NumPy-161b22?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/SciPy-161b22?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy" />
+  <img src="https://img.shields.io/badge/LangChain-161b22?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-161b22?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Qdrant-161b22?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/MLflow-161b22?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow" />
+  <img src="https://img.shields.io/badge/Airflow-161b22?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/Celery-161b22?style=for-the-badge&logo=celery&logoColor=white" alt="Celery" />
+  <img src="https://img.shields.io/badge/gRPC-161b22?style=for-the-badge&logo=grpc&logoColor=white" alt="gRPC" />
 </p>
 
 ### Featured Projects
