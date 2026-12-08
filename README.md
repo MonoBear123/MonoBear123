@@ -45,5 +45,5 @@
 | [**Airflow & MLOps Pipelines**](https://github.com/MonoBear123/cars_airflow_pipeline) | `Airflow 3` `Polars` `MLflow` `scikit-learn` | Containerized ETL with custom `CarsHook` & Flask API (`cars_airflow_pipeline`), plus a movie revenue training DAG with `GridSearchCV` & `MLflow` tracking ([`airflow_pipline`](https://github.com/MonoBear123/airflow_pipline)). |
 
 <p align="center">
-  <img src="koi-pond/pond.svg" width="100%" alt="My koi pond grows with every contribution" />
+  <img src="koi/pond.gif" width="360" alt="GitHub Koi Pond" />
 </p>
