@@ -1,8 +1,15 @@
-<img align="right" src="koi/pond.gif" width="170" alt="GitHub Koi Pond" />
-
 # MonoBear123
 
-<h3>Data Scientist / ML Engineer</h3>
+<img align="right" src="koi/pond.gif" width="170" alt="GitHub Koi Pond" />
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/role-dark.svg" />
+    <img src="assets/role-light.svg" height="44" alt="Data Scientist / ML Engineer" />
+  </picture>
+</p>
+
+<p><br /><br /></p>
 
 <p>
   <a href="https://t.me/MONOBEARW"><img src="https://img.shields.io/badge/Telegram-@MONOBEARW-161b22?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=8b949e" alt="Telegram" /></a>
