@@ -1,4 +1,4 @@
-# Hi, I'm Andrey Sakovich (`MonoBear123`)
+
 
 **Data Scientist / ML Engineer Intern** · 3rd-year B.Sc. student in *AI Algorithms* at **Ural Federal University (UrFU, IRIT-RTF)** · Ekaterinburg (Remote / Hybrid)
 
