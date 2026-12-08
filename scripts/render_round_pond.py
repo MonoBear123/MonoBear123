@@ -11,6 +11,8 @@ from PIL import Image, ImageChops, ImageDraw
 NATIVE_SIZE = 288
 SCALE = 2
 OUT_SIZE = NATIVE_SIZE * SCALE  # 576x576
+TOP_PAD = 24  # transparent top padding to balance h1 vs hr margins in GitHub README
+OUT_H = OUT_SIZE + TOP_PAD
 CENTER = NATIVE_SIZE // 2  # 144
 WATER_R = 124
 RIM_OUTER_R = 139
@@ -297,8 +299,8 @@ def render_pond(input_gif: Path, output_gif: Path) -> None:
 
         quant = scene.convert("RGB").quantize(palette=quant_ref, dither=Image.Dither.NONE)
         shifted = quant.point(lambda p: p + 1)
-        transparent_frame = Image.new("P", (OUT_SIZE, OUT_SIZE), 0)
-        transparent_frame.paste(shifted, (0, 0), mask_bin)
+        transparent_frame = Image.new("P", (OUT_SIZE, OUT_H), 0)
+        transparent_frame.paste(shifted, (0, TOP_PAD), mask_bin)
         transparent_frame.putpalette(full_palette)
         out_frames.append(transparent_frame)
         durations.append(duration)
@@ -311,7 +313,7 @@ def render_pond(input_gif: Path, output_gif: Path) -> None:
     for frame in out_frames[1:]:
         curr_bytes = frame.tobytes()
         diff_bytes = bytes(c if c != p else 0 for c, p in zip(curr_bytes, prev_bytes))
-        df = Image.frombytes("P", (OUT_SIZE, OUT_SIZE), diff_bytes)
+        df = Image.frombytes("P", (OUT_SIZE, OUT_H), diff_bytes)
         df.putpalette(full_palette)
         delta_frames.append(df)
         prev_bytes = curr_bytes
