@@ -1,4 +1,4 @@
-<img align="right" src="koi/pond.gif" width="175" alt="GitHub Koi Pond" />
+<img align="right" src="koi/pond.gif" width="130" alt="GitHub Koi Pond" />
 
 <p>
   <picture>
@@ -6,8 +6,6 @@
     <img src="assets/role-light.svg" height="50" alt="Data Scientist / ML Engineer" />
   </picture>
 </p>
-
-<p><br /><br /><br /></p>
 
 <p>
   <a href="https://t.me/MONOBEARW"><img src="https://img.shields.io/badge/Telegram-@MONOBEARW-161b22?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=8b949e" alt="Telegram" /></a>
