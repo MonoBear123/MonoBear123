@@ -57,6 +57,10 @@ I work on machine learning and data systems: from tabular ranking ensembles and 
 </p>
 
 <p align="center">
+  <img src="koi/koi.gif" width="256" alt="My GitHub Koi" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MonoBear123/MonoBear123/output/snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/MonoBear123/MonoBear123/output/snake.svg" alt="Contribution graph eaten by a snake" />
