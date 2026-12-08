@@ -1,13 +1,17 @@
-<h1 align="center">MonoBear123</h1>
+<img align="right" src="koi/pond.gif" width="170" alt="GitHub Koi Pond" />
 
-<p align="center">
-  <b>Data Scientist / ML Engineer</b>
-</p>
+# MonoBear123
 
-<p align="center">
+**Data Scientist / ML Engineer**
+
+<p>
   <a href="https://t.me/MONOBEARW"><img src="https://img.shields.io/badge/Telegram-@MONOBEARW-161b22?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=8b949e" alt="Telegram" /></a>
   <a href="mailto:sakovic001@gmail.com"><img src="https://img.shields.io/badge/Email-sakovic001%40gmail.com-161b22?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=8b949e" alt="Email" /></a>
 </p>
+
+<br clear="right" />
+
+---
 
 <h3 align="center">Stack</h3>
 
@@ -43,7 +47,3 @@
 | [**UrFU × Kaspersky Lab — PC Health SNN Monitor**](https://github.com/XQwart/pc-health-snn-monitor) | `Python` `SNN (KNP)` `FastAPI` | Offline PC telemetry monitoring and minute-ahead CPU overheat prediction MVP combining Spiking Neural Networks and classic ML baselines with calibration & incident logging. |
 | [**Stock Predictor — Microservice Architecture**](https://github.com/MonoBear123/Predictor) | `Go` `gRPC` `Protobuf` `Keras (LSTM)` `PostgreSQL` | Go Auth & Echo API Gateway + Python 4-layer `LSTM` forecasting MOEX hourly quotes, wired via `gRPC` and `Docker Compose`. |
 | [**Airflow & MLOps Pipelines**](https://github.com/MonoBear123/cars_airflow_pipeline) | `Airflow 3` `Polars` `MLflow` `scikit-learn` | Containerized ETL with custom `CarsHook` & Flask API (`cars_airflow_pipeline`), plus a movie revenue training DAG with `GridSearchCV` & `MLflow` tracking ([`airflow_pipline`](https://github.com/MonoBear123/airflow_pipline)). |
-
-<p align="center">
-  <img src="koi/pond.gif" width="360" alt="GitHub Koi Pond" />
-</p>
