@@ -2,7 +2,7 @@
 
 # MonoBear123
 
-**Data Scientist / ML Engineer**
+<h3>Data Scientist / ML Engineer</h3>
 
 <p>
   <a href="https://t.me/MONOBEARW"><img src="https://img.shields.io/badge/Telegram-@MONOBEARW-161b22?style=flat-square&labelColor=0d1117&logo=telegram&logoColor=8b949e" alt="Telegram" /></a>
