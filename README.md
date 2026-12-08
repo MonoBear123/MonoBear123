@@ -1,5 +1,3 @@
-# MonoBear123
-
 <img align="right" src="koi/pond.gif" width="175" alt="GitHub Koi Pond" />
 
 <p>

@@ -11,7 +11,7 @@ from PIL import Image, ImageChops, ImageDraw
 NATIVE_SIZE = 288
 SCALE = 2
 OUT_SIZE = NATIVE_SIZE * SCALE  # 576x576
-TOP_PAD = 24  # transparent top padding to balance h1 vs hr margins in GitHub README
+TOP_PAD = 0
 OUT_H = OUT_SIZE + TOP_PAD
 CENTER = NATIVE_SIZE // 2  # 144
 WATER_R = 124
